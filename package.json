@@ -1,0 +1,23 @@
+{
+  "name": "preptrack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PrepTrack: pelacak persiapan ujian (tryout, belajar, kalender, evaluasi, pengingat) berbasis Paket Ujian.",
+  "workspaces": [
+    "shared",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web && npm run build -w server",
+    "test": "npm test -w shared && npm test -w server",
+    "typecheck": "tsc -p shared --noEmit && tsc -p server --noEmit && tsc -p web --noEmit",
+    "check:generic": "node scripts/check-generic.mjs",
+    "verify": "npm run check:generic && npm run typecheck && npm test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "formatVersi": 1,
+  "id": "cpns-2026",
+  "nama": "CPNS 2026 — Seleksi Kompetensi Dasar (SKD)",
+  "singkatan": "CPNS 2026",
+  "deskripsi": "Seleksi CASN Nasional 2026. Berisi SKD (TWK, TIU, TKP), timeline resmi SSCASN, dan checklist pendaftaran umum. Tambahkan tahap SKB sesuai formasi Anda di menu Materi & Penilaian.",
+  "penyelenggara": "BKN (SSCASN)",
+  "catatan": "Passing grade SKD mengikuti nilai ambang batas seleksi terakhir; ubah di menu Materi & Penilaian bila KepmenPANRB 2026 menetapkan angka berbeda. Materi SKB berbeda untuk setiap instansi dan formasi.",
+  "sumberResmi": [
+    { "nama": "SSCASN BKN", "url": "https://sscasn.bkn.go.id/" }
+  ],
+  "sumberLatihan": [],
+  "tahap": [
+    {
+      "id": "skd",
+      "nama": "SKD",
+      "deskripsi": "Seleksi Kompetensi Dasar (CAT): 110 soal, skor maksimal 550.",
+      "aturanLulus": "setiap-komponen",
+      "agregasi": "jumlah",
+      "komponen": [
+        {
+          "id": "twk",
+          "nama": "TWK",
+          "deskripsi": "Tes Wawasan Kebangsaan — benar bernilai 5, salah/kosong 0.",
+          "jumlahSoal": 30,
+          "skorMin": 0,
+          "skorMaks": 150,
+          "step": 5,
+          "ambangBatas": 65,
+          "topik": ["Nasionalisme", "Integritas", "Bela Negara", "Pilar Negara", "Bahasa Indonesia"]
+        },
+        {
+          "id": "tiu",
+          "nama": "TIU",
+          "deskripsi": "Tes Intelegensia Umum — benar bernilai 5, salah/kosong 0.",
+          "jumlahSoal": 35,
+          "skorMin": 0,
+          "skorMaks": 175,
+          "step": 5,
+          "ambangBatas": 80,
+          "topik": [
+            { "nama": "Verbal", "sub": ["Analogi", "Silogisme", "Analitis"] },
+            { "nama": "Numerik", "sub": ["Berhitung", "Deret Angka", "Perbandingan Kuantitatif", "Soal Cerita"] },
+            { "nama": "Figural", "sub": ["Analogi Gambar", "Ketidaksamaan", "Serial"] }
+          ]
+        },
+        {
+          "id": "tkp",
+          "nama": "TKP",
+          "deskripsi": "Tes Karakteristik Pribadi — tiap opsi bernilai 1–5.",
+          "jumlahSoal": 45,
+          "skorMin": 0,
+          "skorMaks": 225,
+          "step": 1,
+          "ambangBatas": 166,
+          "topik": [
+            "Pelayanan Publik",
+            "Jejaring Kerja",
+            "Sosial Budaya",
+            "Teknologi Informasi dan Komunikasi",
+            "Profesionalisme",
+            "Anti Radikalisme"
+          ]
+        }
+      ]
+    }
+  ],
+  "jenisEvent": [
+    {
+      "id": "pengumuman",
+      "label": "Pengumuman",
+      "warna": "#2563eb",
+      "pengingat": [{ "hari": 0, "acuan": "mulai" }]
+    },
+    {
+      "id": "batas-waktu",
+      "label": "Batas waktu",
+      "warna": "#ea580c",
+      "pengingat": [
+        { "hari": 7, "acuan": "selesai" },
+        { "hari": 3, "acuan": "selesai" },
+        { "hari": 1, "acuan": "selesai" },
+        { "hari": 0, "acuan": "selesai" }
+      ]
+    },
+    {
+      "id": "sanggah",
+      "label": "Masa sanggah",
+      "warna": "#ca8a04",
+      "pengingat": [
+        { "hari": 1, "acuan": "mulai" },
+        { "hari": 0, "acuan": "mulai" },
+        { "hari": 0, "acuan": "selesai" }
+      ]
+    },
+    {
+      "id": "tes",
+      "label": "Pelaksanaan tes",
+      "warna": "#dc2626",
+      "pengingat": [
+        { "hari": 30, "acuan": "mulai" },
+        { "hari": 14, "acuan": "mulai" },
+        { "hari": 7, "acuan": "mulai" },
+        { "hari": 3, "acuan": "mulai" },
+        { "hari": 1, "acuan": "mulai" }
+      ]
+    }
+  ],
+  "timeline": [
+    { "id": "pengumuman-lowongan", "judul": "Pengumuman Lowongan", "mulai": "2026-11-25", "selesai": "2026-12-09", "jenis": "pengumuman" },
+    { "id": "pendaftaran", "judul": "Pendaftaran", "mulai": "2026-11-27", "selesai": "2026-12-21", "jenis": "batas-waktu" },
+    { "id": "hasil-administrasi", "judul": "Pengumuman Hasil Seleksi Administrasi", "mulai": "2027-01-05", "selesai": "2027-01-08", "jenis": "pengumuman" },
+    { "id": "sanggah-administrasi", "judul": "Masa Sanggah Administrasi", "mulai": "2027-01-09", "selesai": "2027-01-11", "jenis": "sanggah" },
+    { "id": "pasca-sanggah-administrasi", "judul": "Pengumuman Pasca Sanggah Administrasi", "mulai": "2027-01-14", "selesai": "2027-01-16", "jenis": "pengumuman" },
+    { "id": "jadwal-skd", "judul": "Pengumuman Jadwal SKD/Selkom", "mulai": "2027-01-27", "selesai": "2027-02-01", "jenis": "pengumuman" },
+    { "id": "pelaksanaan-skd", "judul": "Pelaksanaan SKD/Selkom", "mulai": "2027-02-02", "selesai": "2027-02-21", "jenis": "tes" },
+    { "id": "hasil-skd", "judul": "Pengumuman Hasil SKD/Selkom", "mulai": "2027-03-01", "selesai": "2027-03-07", "jenis": "pengumuman" },
+    { "id": "jadwal-skb", "judul": "Pengumuman Jadwal SKB/SKT/SKTT", "mulai": "2027-03-24", "selesai": "2027-03-29", "jenis": "pengumuman" },
+    { "id": "pelaksanaan-skb-cat", "judul": "Pelaksanaan SKB CAT/SKT CAT/SKTT CAT Metode CAT", "mulai": "2027-03-30", "selesai": "2027-04-06", "jenis": "tes" },
+    { "id": "pelaksanaan-skb-non-cat", "judul": "Pelaksanaan SKB Tambahan/SKT non CAT/SKTT non CAT", "mulai": "2027-04-03", "selesai": "2027-04-12", "jenis": "tes" },
+    { "id": "pra-sanggah-integrasi", "judul": "Pengumuman Pra Sanggah Hasil Integrasi Akhir", "mulai": "2027-04-15", "selesai": "2027-04-20", "jenis": "pengumuman" },
+    { "id": "sanggah-integrasi", "judul": "Masa Sanggah Hasil Integrasi Akhir", "mulai": "2027-04-21", "selesai": "2027-04-23", "jenis": "sanggah" },
+    { "id": "pasca-sanggah-integrasi", "judul": "Pengumuman Pasca Sanggah Hasil Integrasi Akhir", "mulai": "2027-04-29", "selesai": "2027-05-02", "jenis": "pengumuman" },
+    { "id": "pengisian-drh", "judul": "Pengisian DRH", "mulai": "2027-05-03", "selesai": "2027-05-17", "jenis": "batas-waktu" }
+  ],
+  "hitungMundur": [
+    { "label": "Pendaftaran ditutup", "timelineId": "pendaftaran", "acuan": "selesai" },
+    { "label": "SKD dimulai", "timelineId": "pelaksanaan-skd", "acuan": "mulai" },
+    { "label": "SKB CAT dimulai", "timelineId": "pelaksanaan-skb-cat", "acuan": "mulai" }
+  ],
+  "checklist": [
+    { "grup": "Akun & Formasi", "label": "Buat akun SSCASN dan simpan kartu informasi akun", "tenggat": "2026-12-07" },
+    { "grup": "Akun & Formasi", "label": "Baca pengumuman instansi tujuan: syarat IPK, akreditasi, dan dokumen khusus", "tenggat": "2026-12-07" },
+    { "grup": "Akun & Formasi", "label": "Pilih instansi dan formasi", "tenggat": "2026-12-10" },
+    { "grup": "Dokumen Unggah", "label": "Scan KTP", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Pas foto (latar & ukuran sesuai ketentuan)", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Swafoto", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Scan ijazah asli", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Scan transkrip nilai asli", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Bukti akreditasi program studi/perguruan tinggi", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Surat lamaran / surat pernyataan sesuai format instansi", "tenggat": "2026-12-14" },
+    { "grup": "Dokumen Unggah", "label": "Dokumen pendukung lain sesuai pengumuman instansi", "tenggat": "2026-12-14" },
+    { "grup": "Finalisasi", "label": "Cek ulang format dan ukuran semua file unggahan", "tenggat": "2026-12-18" },
+    { "grup": "Finalisasi", "label": "Akhiri (submit) pendaftaran di SSCASN", "tenggat": "2026-12-19", "catatan": "Beri jarak beberapa hari sebelum penutupan untuk menghindari server padat." },
+    { "grup": "Finalisasi", "label": "Unduh/cetak resume dan kartu pendaftaran", "tenggat": "2026-12-19" }
+  ],
+  "target": {
+    "jamPerMinggu": 14,
+    "tryoutPerMinggu": 2
+  }
+}

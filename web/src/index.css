@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}
+
+.angka {
+  font-variant-numeric: tabular-nums;
+}
+
+/* FullCalendar: selaraskan dengan tampilan aplikasi */
+.fc {
+  --fc-border-color: #e2e8f0;
+  --fc-today-bg-color: #eef2ff;
+  --fc-button-bg-color: #ffffff;
+  --fc-button-text-color: #334155;
+  --fc-button-border-color: #cbd5e1;
+  --fc-button-hover-bg-color: #f1f5f9;
+  --fc-button-hover-border-color: #cbd5e1;
+  --fc-button-active-bg-color: #4f46e5;
+  --fc-button-active-border-color: #4f46e5;
+  --fc-event-border-color: transparent;
+  font-size: 0.85rem;
+}
+.fc .fc-button {
+  @apply rounded-lg text-sm font-medium shadow-none;
+}
+.fc .fc-button-primary:not(:disabled).fc-button-active {
+  color: #fff;
+}
+.fc .fc-toolbar-title {
+  @apply text-lg font-semibold text-slate-800;
+}
+.fc .fc-daygrid-event {
+  @apply rounded-md px-1;
+  cursor: pointer;
+}
+.fc .fc-event.ev-selesai {
+  opacity: 0.55;
+}
+.fc .fc-event.ev-selesai .fc-event-title {
+  text-decoration: line-through;
+}
+.fc .fc-col-header-cell-cushion,
+.fc .fc-daygrid-day-number {
+  @apply text-slate-600 no-underline;
+}

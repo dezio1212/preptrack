@@ -1,0 +1,25 @@
+name: preptrack
+
+services:
+  preptrack:
+    build: .
+    image: preptrack:latest
+    container_name: preptrack
+    ports:
+      # Localhost only: your study data is personal, do not expose it to the network.
+      - "127.0.0.1:3790:3790"
+    environment:
+      # Exam packages imported automatically ONLY when the database is still empty (comma-separated).
+      PAKET_AWAL: cpns-2026.json
+      TZ_APP: Asia/Jakarta
+    volumes:
+      - preptrack-data:/data
+      # Exam package folder: drop new .json packages here without rebuilding.
+      - ./paket:/app/paket:ro
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  preptrack-data:
+    name: preptrack-data

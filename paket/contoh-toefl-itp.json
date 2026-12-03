@@ -1,0 +1,34 @@
+{
+  "formatVersi": 1,
+  "id": "contoh-toefl-itp",
+  "nama": "Contoh — TOEFL ITP",
+  "singkatan": "TOEFL ITP",
+  "deskripsi": "Paket contoh untuk menunjukkan PrepTrack dapat dipakai untuk ujian selain yang aktif. Tanggal hanya ilustrasi.",
+  "sumberResmi": [],
+  "sumberLatihan": [],
+  "tahap": [
+    {
+      "id": "itp",
+      "nama": "TOEFL ITP",
+      "aturanLulus": "total",
+      "ambangTotal": 550,
+      "agregasi": "jumlah",
+      "faktorTotal": 3.3333333333,
+      "pembulatanTotal": 1,
+      "komponen": [
+        { "id": "listening", "nama": "Listening", "jumlahSoal": 50, "skorMin": 31, "skorMaks": 68, "topik": ["Short Conversations", "Long Conversations", "Talks"] },
+        { "id": "structure", "nama": "Structure & Written Expression", "jumlahSoal": 40, "skorMin": 31, "skorMaks": 68, "topik": [{ "nama": "Structure", "sub": ["Clauses", "Verb Forms"] }, "Written Expression"] },
+        { "id": "reading", "nama": "Reading", "jumlahSoal": 50, "skorMin": 31, "skorMaks": 67, "topik": ["Main Idea", "Detail", "Vocabulary", "Inference"] }
+      ]
+    }
+  ],
+  "jenisEvent": [
+    { "id": "tes", "label": "Tes", "warna": "#dc2626", "pengingat": [{ "hari": 7, "acuan": "mulai" }, { "hari": 1, "acuan": "mulai" }] }
+  ],
+  "timeline": [
+    { "id": "hari-tes", "judul": "Hari tes", "mulai": "2027-06-12", "jenis": "tes" }
+  ],
+  "hitungMundur": [{ "label": "Hari tes", "timelineId": "hari-tes" }],
+  "checklist": [{ "grup": "Pendaftaran", "label": "Daftar sesi tes" }],
+  "target": { "jamPerMinggu": 6 }
+}
