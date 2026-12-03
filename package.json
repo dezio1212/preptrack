@@ -2,6 +2,7 @@
   "name": "preptrack",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "PrepTrack: pelacak persiapan ujian (tryout, belajar, kalender, evaluasi, pengingat) berbasis Paket Ujian.",
   "workspaces": [
     "shared",

@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="#english">English</a> · <a href="#bahasa-indonesia">Bahasa Indonesia</a>
+  <a href="#english">English</a> · <a href="#bahasa-indonesia">Bahasa Indonesia</a> ·
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" align="center"></a>
 </p>
 
 ![Dashboard](docs/screenshots/dashboard.png)
@@ -141,6 +142,11 @@ npm run verify       # generic check + type check + tests
 PrepTrack is not affiliated with BKN, SSCASN, or any exam provider. Dates and passing grades in the bundled
 package come from public announcements at the time of writing. Always check them against official sources.
 
+### License
+
+Released under the [MIT License](LICENSE). You are free to use, modify, and share PrepTrack, including for
+your own exam packages, as long as the copyright notice is kept.
+
 ---
 
 ## Bahasa Indonesia
@@ -252,3 +258,8 @@ npm run verify       # cek generik + typecheck + tes
 
 PrepTrack tidak berafiliasi dengan BKN, SSCASN, maupun penyelenggara ujian mana pun. Tanggal dan passing grade
 di paket bawaan diambil dari pengumuman publik saat paket dibuat. Selalu cocokkan dengan sumber resmi.
+
+### Lisensi
+
+Dirilis di bawah [Lisensi MIT](LICENSE). Anda bebas memakai, memodifikasi, dan membagikan PrepTrack, termasuk
+membuat paket ujian sendiri, selama pemberitahuan hak cipta tetap disertakan.
